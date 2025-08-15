@@ -1,0 +1,1 @@
+Поместите сюда изображения для секций: hero.jpg, workshop.jpg, sample1-after.jpg, sample2-after.jpg, sample3-after.jpg.
